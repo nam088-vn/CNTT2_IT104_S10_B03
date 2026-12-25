@@ -21,7 +21,7 @@
         </ul>
       </nav>
       <div class="shop-tools">
-        <!-- GET đưa từ khóa lên URL để có thể xem, chia sẻ và đánh dấu trang kết quả tìm kiếm. -->
+        <!-- Dùng GET thay vì POST vì tìm kiếm chỉ đọc dữ liệu: từ khóa hiện trên URL để có thể xem, chia sẻ và đánh dấu trang kết quả. -->
         <form class="search-form" action="/tim-kiem" method="get">
           <label for="tu-khoa">Tìm</label>
           <input type="text" id="tu-khoa" name="tu_khoa" placeholder="Ô gấp, áo mưa" required>
